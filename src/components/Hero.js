@@ -13,8 +13,11 @@ export default function Hero() {
           </Box>
         </Box>
         <Box as={Box} px={5} my={[4, 3, 0]} width={[1, 1, 1, 7 / 12]}>
-          <Heading as="h1" sx={{color: 'accent.fg', fontSize: [48, 56, 84], mb: 1}}>
-            Primer
+          <Heading
+            as="h1"
+            sx={{color: 'accent.fg', fontSize: [48, 56, 84], fontWeight: 700, maxWidth: 720, textAlign: 'center', mb: 1}}
+          >
+            Agora temos uma extensão para editar direto no navegador e gerar PR
           </Heading>
           <Text as="h2" sx={{fontWeight: 'normal', fontSize: [4, 5, 5, 6], mb: 3, mt: 0, lineHeight: 1.25}}>
             Design, build, and create with GitHub’s design system
